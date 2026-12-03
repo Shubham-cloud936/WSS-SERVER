@@ -2,7 +2,7 @@ const { WebSocketServer } = require('ws');
 
 // Render automatically assigns the PORT environment variable
 const port = process.env.PORT || 8080;
-const wss = new WebSocketServer({ port });
+const wss = new WebSocketServer({ 8080});
 
 wss.on('connection', (ws) => {
   console.log('Client connected');
